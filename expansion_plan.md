@@ -1,11 +1,15 @@
-# Creative Expansion Plan
+# Creative Expansion Plan (V3.0 - Edge Revision)
 
-## Signature Section: The Entropy Garden
-**Tech:** Matter.js + React
-**Concept:** Destructible DOM Grid
-**Status:** Spec Approved
+## Signature Section: The Graveyard
+**Concept:** Radical Transparency / Abandoned Projects
+**Tech:** Glitch Shaders + Semantic Grid
+**Risk:** High (Admitting Failure)
+
+## Experience Section: The Black Box
+**Concept:** No Instructions / Puzzle to Unlock Content
+**Tech:** R3F + Drag Physics
+**Risk:** High (Filters Users)
 
 ## Core Sections
-- MacroHero (R3F)
+- Monolith (Refractive R3F)
 - WorkIndex (Ticker)
-- GravitySkills (Force Graph)
